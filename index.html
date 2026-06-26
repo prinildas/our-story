@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght=0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="space-canvas"></canvas>
+    <div id="hearts-container"></div>
+
+    <main>
+        <!-- HERO SECTION WITH INTEGRATED MUSIC PLAYER -->
+        <section class="hero-section">
+            <div class="hero-card glass-card reveal active">
+                <span class="subtitle">Welcome to Our World</span>
+                <h1>Forever & Always</h1>
+                <p class="hero-phrase">A premium space dedicated to the most beautiful chapters of my life.</p>
+                
+                <div class="center-audio-player">
+                    <p class="audio-hint">✨ Tune in to our soundtrack before exploring:</p>
+                    <div class="audio-pill">
+                        <button id="play-pause-btn">▶</button>
+                        <div class="track-info">
+                            <span class="track-title">Our Favorite Song</span>
+                            <span class="track-status">Paused</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-indicator">
+                    <div class="mouse-wheel"></div>
+                    <span>Scroll to Explore Our Story</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIVE TIMER SECTION -->
+        <section id="timer-section">
+            <div class="counter-card glass-card reveal">
+                <h2>Days of Loving You</h2>
+                <div class="counter-grid">
+                    <div class="counter-item">
+                        <span id="days" class="counter-number">3652</span>
+                        <span class="counter-label">Days</span>
+                    </div>
+                    <div class="counter-item">
+                        <span id="hours" class="counter-number">00</span>
+                        <span class="counter-label">Hours</span>
+                    </div>
+                    <div class="counter-item">
+                        <span id="minutes" class="counter-number">00</span>
+                        <span class="counter-label">Minutes</span>
+                    </div>
+                    <div class="counter-item">
+                        <span id="seconds" class="counter-number">00</span>
+                        <span class="counter-label">Seconds</span>
+                    </div>
+                </div>
+                <p class="counter-subtext">...and counting toward forever.</p>
+            </div>
+        </section>
+
+        <!-- CHAPTERS OF OUR STORY (SCHOOL -> COLLEGE -> MARRIAGE) -->
+        <section id="narrative-chapters">
+            <h2 class="section-title">How Our Story Unfolded</h2>
+            
+            <div class="narrative-row reveal">
+                <div class="narrative-text glass-card">
+                    <span class="chapter-tag">The Beginning</span>
+                    <h3>School Days Sweethearts</h3>
+                    <p>Where it all started. Innocent glances across corridors, stolen moments between classes, and the beautiful realization that this wasn't just a simple crush. We grew up together, laying the foundation for everything we are today.</p>
+                </div>
+                <div class="narrative-visual glass-card vintage-stack">
+                    <img src="images/old_photo1.jpg" alt="School Days Memory" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23eee\'/><text x=\'10\' y=\'50\' fill=\'%23aaa\'>Her Old Photo 1</text></svg>'">
+                    <div class="caption">Stolen smiles from the early days</div>
+                </div>
+            </div>
+
+            <div class="narrative-row reverse reveal">
+                <div class="narrative-text glass-card">
+                    <span class="chapter-tag">The Perfect Dynamic</span>
+                    <h3>Extrovert 🤝 Introvert</h3>
+                    <p>They say opposites attract, but with us, it feels like divine architecture. She brings the vibrant sunshine, the laughter, and the energy that lights up every room she enters. I bring the calm waters, the quiet comfort, and the anchor. It is exactly how God brings two different worlds together to create one perfect universe.</p>
+                </div>
+                <div class="narrative-visual glass-card vintage-stack">
+                    <img src="images/old_photo2.jpg" alt="Our Contrast" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23eee\'/><text x=\'10\' y=\'50\' fill=\'%23aaa\'>Her Old Photo 2</text></svg>'">
+                    <div class="caption">When fireworks meet the calm night sky</div>
+                </div>
+            </div>
+
+            <div class="narrative-row reveal">
+                <div class="narrative-text glass-card">
+                    <span class="chapter-tag">The Evolution</span>
+                    <h3>College & Beyond</h3>
+                    <p>New environments, changing worlds, but the one constant was us. We navigated assignments, late-night study sessions, career pressures, and the transition into adulthood side by side, proving that our bond only grows stronger with time.</p>
+                </div>
+                <div class="narrative-visual glass-card wheels-comparison">
+                    <div class="wheel-box">
+                        <img src="images/old_car.jpg" alt="Our Old Car" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23eee\'/><text x=\'20\' y=\'50\' fill=\'%23aaa\'>Old Car Pic</text></svg>'">
+                        <span>Where the rides started</span>
+                    </div>
+                    <div class="wheel-box">
+                        <img src="images/new_car.jpg" alt="Our New Car" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23eee\'/><text x=\'20\' y=\'50\' fill=\'%23aaa\'>New Car Pic</text></svg>'">
+                        <span>New wheels, same destination</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="narrative-row reverse reveal">
+                <div class="narrative-text glass-card highlighted-card">
+                    <span class="chapter-tag">The Next Step</span>
+                    <h3>The Horizon: Marriage</h3>
+                    <p>And now, we stand on the edge of the most beautiful transformation yet. From school kids holding hands to two souls ready to build a lifetime under one roof. The journey behind us was unforgettable, but the one ahead is our forever destination.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MILESTONE TIMELINE (1st, 5th, 10th YEAR) -->
+        <section id="timeline-section">
+            <h2 class="section-title">Our Growth Milestones</h2>
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item left reveal">
+                    <div class="timeline-content glass-card">
+                        <span class="date">Milestone One</span>
+                        <h3>The 1st Year</h3>
+                        <p>Learning each other's rhythms, building habits, and figuring out how perfectly our puzzle pieces match. A year of sweet beginnings and setting up our foundations.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right reveal">
+                    <div class="timeline-content glass-card">
+                        <span class="date">Milestone Two</span>
+                        <h3>The 5th Year</h3>
+                        <p>Half a decade of shared secrets, inside jokes, overcoming hurdles together, and realizing that life without each other is simply unimaginable.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left reveal">
+                    <div class="timeline-content glass-card">
+                        <span class="date">Milestone Three</span>
+                        <h3>The 10th Year & Beyond</h3>
+                        <p>A grand testament to resilience, unwavering trust, and an infinite vault of memories. Ten years of solid proof that our love is built to withstand time itself.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- POLAROID PHOTO GALLERY (3 MILESTONE MILESTONE COUPLE IMAGES) -->
+        <section id="gallery-section">
+            <h2 class="section-title">Captured Milestones</h2>
+            <div class="gallery-grid reveal">
+                <div class="polaroid">
+                    <div class="polaroid-img-wrapper">
+                        <img src="images/photo1.jpg" alt="1st Year Couple Pic" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23eee\'/><text x=\'20\' y=\'50\' fill=\'%23aaa\'>1st Year Pic</text></svg>'">
+                    </div>
+                    <div class="polaroid-caption">Our 1st Year</div>
+                </div>
+                <div class="polaroid">
+                    <div class="polaroid-img-wrapper">
+                        <img src="images/photo2.jpg" alt="5th Year Couple Pic" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23eee\'/><text x=\'20\' y=\'50\' fill=\'%23aaa\'>5th Year Pic</text></svg>'">
+                    </div>
+                    <div class="polaroid-caption">Our 5th Year</div>
+                </div>
+                <div class="polaroid">
+                    <div class="polaroid-img-wrapper">
+                        <img src="images/photo3.jpg" alt="10th Year Couple Pic" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23eee\'/><text x=\'20\' y=\'50\' fill=\'%23aaa\'>10th Year Pic</text></svg>'">
+                    </div>
+                    <div class="polaroid-caption">Our 10th Year</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOVE LETTER BOX -->
+        <section id="letter-section">
+            <h2 class="section-title">A Message For You</h2>
+            <div class="envelope-wrapper reveal">
+                <div class="envelope" id="love-envelope">
+                    <div class="front-flap"></div>
+                    <div class="pocket"></div>
+                    <div class="letter-card">
+                        <div class="letter-content">
+                            <p class="salutation">My Dearest,</p>
+                            <p>Every single day with you feels like an exquisite gift. Your laughter illuminates my world, and your kindness anchors my soul. Thank you for being my partner, my confidante, and my greatest adventure.</p>
+                            <p>I love you more than words can eloquently capture.</p>
+                            <p class="valediction">Yours Truly,</p>
+                            <p class="signature">Me</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="envelope-hint">Click the envelope to open your letter</p>
+        </section>
+
+        <!-- SECRET QUIZ UNLOCK SYSTEM (MOVIE ANSWER CHECKING) -->
+        <section id="secret-section">
+            <div class="secret-card glass-card reveal">
+                <h2>The Final Key</h2>
+                <p>What was the first movie we ever watched together?</p>
+                <div class="input-group">
+                    <input type="text" id="secret-input" placeholder="Enter movie title..." autocomplete="off">
+                    <button id="secret-btn">Unlock</button>
+                </div>
+                <div id="error-log" class="error-msg"></div>
+
+                <div id="surprise-container" class="hidden">
+                    <div class="divider"></div>
+                    <h3 class="surprise-text">You Found It! ❤️</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 20px;">Look up! Our future is as bright as these lights.</p>
+                    <button class="action-btn" id="celebrate-trigger-btn">Celebration Active ✨</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with love, forever yours. &copy; 2026</p>
+    </footer>
+
+    <!-- AUDIO CORE ELEMENT -->
+    <audio id="bg-music" loop>
+        <source src="music/bg-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
